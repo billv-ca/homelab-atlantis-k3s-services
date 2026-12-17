@@ -89,7 +89,7 @@ resource "kubernetes_stateful_set_v1" "craftycontroller" {
             run_as_non_root = true
           }
           name              = "crafty-controller"
-          image             = "registry.gitlab.com/crafty-controller/crafty-4:4.11.1"
+          image             = "registry.gitlab.com/crafty-controller/crafty-4:4.11.2"
           image_pull_policy = "Always"
           resources {
             requests = {
